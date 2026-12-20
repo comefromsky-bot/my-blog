@@ -63,13 +63,7 @@ export const profileConfig: ProfileConfig = {
 	avatar: "assets/images/site-avatar.jpg", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
 	name: "日常拾光",
 	bio: "記錄刻意學習、旅行攝影與生活記事。",
-	links: [
-		{
-			name: "GitHub",
-			icon: "fa6-brands:github",
-			url: "https://github.com/comefromsky-bot/my-blog",
-		},
-	],
+	links: [],
 };
 
 export const licenseConfig: LicenseConfig = {
